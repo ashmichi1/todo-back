@@ -9,4 +9,10 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+
+  // Health endpoint for platforms like Render
+  @Get('health')
+  getHealth() {
+    return { status: 'ok' };
+  }
 }
